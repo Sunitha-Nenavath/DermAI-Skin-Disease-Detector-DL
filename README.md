@@ -1,4 +1,6 @@
-# DermAI: Skin Disease Detector from Mobile Images Using Deep Learning
+# DermAI: Skin Disease Detector from Mobile Images Using Deep Learning 
+
+Live Demo: https://dermai-skin-disease-detector-using-dl.onrender.com
 
 > **Clinical & Regulatory Notice**: **AI-assisted analysis, not a standalone medical diagnosis.** DermAI is an AI-assisted screening and clinical decision-support tool, NOT a diagnostic tool. In-person evaluation by a licensed dermatologist is mandatory. Use only public or de-identified demo data.
 
@@ -22,28 +24,8 @@ DermAI consists of two decoupled services:
 
 ---
 
-## 2. Environment Variables
 
-Configure `.env` (or Cloud Run env vars) from `.env.example`:
-
-```bash
-# Port for the Node.js + Express full-stack server
-PORT=3000
-
-# Optional PyTorch FastAPI ML Service URL (leave empty to run in truthful DEMO MODE)
-ML_SERVICE_URL=
-
-# Optional Demo Credentials (Module 16)
-VITE_DEMO_PATIENT_PASSWORD=
-VITE_DEMO_CLINICIAN_PASSWORD=
-VITE_DEMO_RESEARCHER_PASSWORD=
-VITE_DEMO_ML_PASSWORD=
-VITE_DEMO_ADMIN_PASSWORD=
-```
-
----
-
-## 3. Running Locally
+## 2. Running Locally
 
 ```bash
 # 1. Install dependencies
