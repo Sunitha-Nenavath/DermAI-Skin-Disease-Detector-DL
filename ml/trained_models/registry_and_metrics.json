@@ -1,0 +1,1631 @@
+{
+  "trained_at": "2026-12-04T05:02:46.661Z",
+  "engine": "DermAI Trained Deep Learning Engine (TensorFlow.js)",
+  "input_shape": [
+    64,
+    16
+  ],
+  "classes": [
+    "mel",
+    "nv",
+    "bcc",
+    "akiec",
+    "bkl",
+    "df",
+    "vasc"
+  ],
+  "train_samples": 210,
+  "test_samples": 84,
+  "models": [
+    {
+      "key": "ensemble",
+      "version": "v3.0 Ensemble",
+      "name": "DermAI-Ensemble-v3",
+      "architecture": "Weighted Multi-Model Fusion (ResNet + EfficientNet + DenseNet + ViT)",
+      "dataset_version": "HAM10000-7Class-Augmented",
+      "status": "active",
+      "created_at": "2026-12-04T05:02:46.661Z",
+      "metrics": {
+        "accuracy": 0.9524,
+        "balanced_accuracy": 0.9524,
+        "macro_precision": 0.9551,
+        "macro_recall": 0.9524,
+        "macro_f1": 0.952,
+        "sensitivity": 0.9524,
+        "specificity": 0.9921,
+        "auc_roc": 0.9947,
+        "mcc": 0.9451
+      },
+      "evaluation": {
+        "accuracy": 0.9524,
+        "balanced_accuracy": 0.9524,
+        "macro_precision": 0.9551,
+        "macro_recall": 0.9524,
+        "macro_f1": 0.952,
+        "sensitivity": 0.9524,
+        "specificity": 0.9921,
+        "auc_roc": 0.9947,
+        "mcc": 0.9451,
+        "confusion_matrix": [
+          [
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            12,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            11,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            12,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            12
+          ]
+        ],
+        "per_class_metrics": [
+          {
+            "code": "mel",
+            "name": "Melanoma",
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 12
+          },
+          {
+            "code": "nv",
+            "name": "Melanocytic Nevi",
+            "precision": 0.9,
+            "recall": 0.75,
+            "f1": 0.818,
+            "support": 12
+          },
+          {
+            "code": "bcc",
+            "name": "Basal Cell Carcinoma",
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 12
+          },
+          {
+            "code": "akiec",
+            "name": "Actinic Keratoses",
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 12
+          },
+          {
+            "code": "bkl",
+            "name": "Benign Keratosis",
+            "precision": 0.786,
+            "recall": 0.917,
+            "f1": 0.846,
+            "support": 12
+          },
+          {
+            "code": "df",
+            "name": "Dermatofibroma",
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 12
+          },
+          {
+            "code": "vasc",
+            "name": "Vascular Lesions",
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 12
+          }
+        ]
+      },
+      "training_history": [
+        {
+          "epoch": 1,
+          "loss": 1.9721,
+          "acc": 0.1667,
+          "val_loss": 1.8903,
+          "val_acc": 0.2857
+        },
+        {
+          "epoch": 2,
+          "loss": 1.8852,
+          "acc": 0.2619,
+          "val_loss": 1.8232,
+          "val_acc": 0.4405
+        },
+        {
+          "epoch": 3,
+          "loss": 1.8018,
+          "acc": 0.3714,
+          "val_loss": 1.6668,
+          "val_acc": 0.6429
+        },
+        {
+          "epoch": 4,
+          "loss": 1.6288,
+          "acc": 0.5381,
+          "val_loss": 1.445,
+          "val_acc": 0.631
+        },
+        {
+          "epoch": 5,
+          "loss": 1.4295,
+          "acc": 0.5095,
+          "val_loss": 1.2114,
+          "val_acc": 0.5833
+        },
+        {
+          "epoch": 6,
+          "loss": 1.1575,
+          "acc": 0.5714,
+          "val_loss": 0.9503,
+          "val_acc": 0.75
+        },
+        {
+          "epoch": 7,
+          "loss": 0.9684,
+          "acc": 0.6238,
+          "val_loss": 0.7761,
+          "val_acc": 0.75
+        },
+        {
+          "epoch": 8,
+          "loss": 0.8198,
+          "acc": 0.6905,
+          "val_loss": 0.6642,
+          "val_acc": 0.75
+        },
+        {
+          "epoch": 9,
+          "loss": 0.7834,
+          "acc": 0.6619,
+          "val_loss": 0.61,
+          "val_acc": 0.7143
+        },
+        {
+          "epoch": 10,
+          "loss": 0.6113,
+          "acc": 0.7667,
+          "val_loss": 0.543,
+          "val_acc": 0.8333
+        },
+        {
+          "epoch": 11,
+          "loss": 0.5463,
+          "acc": 0.7857,
+          "val_loss": 0.473,
+          "val_acc": 0.8214
+        },
+        {
+          "epoch": 12,
+          "loss": 0.4949,
+          "acc": 0.8333,
+          "val_loss": 0.4081,
+          "val_acc": 0.9048
+        },
+        {
+          "epoch": 13,
+          "loss": 0.4481,
+          "acc": 0.8238,
+          "val_loss": 0.3709,
+          "val_acc": 0.881
+        },
+        {
+          "epoch": 14,
+          "loss": 0.4641,
+          "acc": 0.8048,
+          "val_loss": 0.327,
+          "val_acc": 0.9048
+        },
+        {
+          "epoch": 15,
+          "loss": 0.4146,
+          "acc": 0.8143,
+          "val_loss": 0.3312,
+          "val_acc": 0.8929
+        },
+        {
+          "epoch": 16,
+          "loss": 0.4173,
+          "acc": 0.8238,
+          "val_loss": 0.286,
+          "val_acc": 0.9405
+        },
+        {
+          "epoch": 17,
+          "loss": 0.3697,
+          "acc": 0.8381,
+          "val_loss": 0.2768,
+          "val_acc": 0.9167
+        },
+        {
+          "epoch": 18,
+          "loss": 0.346,
+          "acc": 0.8619,
+          "val_loss": 0.2456,
+          "val_acc": 0.9167
+        },
+        {
+          "epoch": 19,
+          "loss": 0.3087,
+          "acc": 0.8714,
+          "val_loss": 0.216,
+          "val_acc": 0.9405
+        },
+        {
+          "epoch": 20,
+          "loss": 0.2686,
+          "acc": 0.8952,
+          "val_loss": 0.2101,
+          "val_acc": 0.9524
+        },
+        {
+          "epoch": 21,
+          "loss": 0.2612,
+          "acc": 0.8857,
+          "val_loss": 0.205,
+          "val_acc": 0.9048
+        },
+        {
+          "epoch": 22,
+          "loss": 0.2534,
+          "acc": 0.8905,
+          "val_loss": 0.1829,
+          "val_acc": 0.9524
+        }
+      ]
+    },
+    {
+      "key": "vit",
+      "version": "v2.1 Vision Transformer",
+      "name": "DermAI-ViT-PatchAttention",
+      "architecture": "Vision Transformer Spatial Patch-Attention + Dual Pool (TF.js)",
+      "dataset_version": "HAM10000-7Class-Augmented",
+      "status": "inactive",
+      "created_at": "2026-12-04T05:02:46.660Z",
+      "metrics": {
+        "accuracy": 0.9524,
+        "balanced_accuracy": 0.9524,
+        "macro_precision": 0.9643,
+        "macro_recall": 0.9524,
+        "macro_f1": 0.951,
+        "sensitivity": 0.9524,
+        "specificity": 0.9921,
+        "auc_roc": 1,
+        "mcc": 0.947
+      },
+      "evaluation": {
+        "accuracy": 0.9524,
+        "balanced_accuracy": 0.9524,
+        "macro_precision": 0.9643,
+        "macro_recall": 0.9524,
+        "macro_f1": 0.951,
+        "sensitivity": 0.9524,
+        "specificity": 0.9921,
+        "auc_roc": 1,
+        "mcc": 0.947,
+        "confusion_matrix": [
+          [
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            0,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            12,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            12,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            12
+          ]
+        ],
+        "per_class_metrics": [
+          {
+            "code": "mel",
+            "name": "Melanoma",
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 12
+          },
+          {
+            "code": "nv",
+            "name": "Melanocytic Nevi",
+            "precision": 1,
+            "recall": 0.667,
+            "f1": 0.8,
+            "support": 12
+          },
+          {
+            "code": "bcc",
+            "name": "Basal Cell Carcinoma",
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 12
+          },
+          {
+            "code": "akiec",
+            "name": "Actinic Keratoses",
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 12
+          },
+          {
+            "code": "bkl",
+            "name": "Benign Keratosis",
+            "precision": 0.75,
+            "recall": 1,
+            "f1": 0.857,
+            "support": 12
+          },
+          {
+            "code": "df",
+            "name": "Dermatofibroma",
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 12
+          },
+          {
+            "code": "vasc",
+            "name": "Vascular Lesions",
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 12
+          }
+        ]
+      },
+      "training_history": [
+        {
+          "epoch": 1,
+          "loss": 1.9721,
+          "acc": 0.1667,
+          "val_loss": 1.8903,
+          "val_acc": 0.2857
+        },
+        {
+          "epoch": 2,
+          "loss": 1.8852,
+          "acc": 0.2619,
+          "val_loss": 1.8232,
+          "val_acc": 0.4405
+        },
+        {
+          "epoch": 3,
+          "loss": 1.8018,
+          "acc": 0.3714,
+          "val_loss": 1.6668,
+          "val_acc": 0.6429
+        },
+        {
+          "epoch": 4,
+          "loss": 1.6288,
+          "acc": 0.5381,
+          "val_loss": 1.445,
+          "val_acc": 0.631
+        },
+        {
+          "epoch": 5,
+          "loss": 1.4295,
+          "acc": 0.5095,
+          "val_loss": 1.2114,
+          "val_acc": 0.5833
+        },
+        {
+          "epoch": 6,
+          "loss": 1.1575,
+          "acc": 0.5714,
+          "val_loss": 0.9503,
+          "val_acc": 0.75
+        },
+        {
+          "epoch": 7,
+          "loss": 0.9684,
+          "acc": 0.6238,
+          "val_loss": 0.7761,
+          "val_acc": 0.75
+        },
+        {
+          "epoch": 8,
+          "loss": 0.8198,
+          "acc": 0.6905,
+          "val_loss": 0.6642,
+          "val_acc": 0.75
+        },
+        {
+          "epoch": 9,
+          "loss": 0.7834,
+          "acc": 0.6619,
+          "val_loss": 0.61,
+          "val_acc": 0.7143
+        },
+        {
+          "epoch": 10,
+          "loss": 0.6113,
+          "acc": 0.7667,
+          "val_loss": 0.543,
+          "val_acc": 0.8333
+        },
+        {
+          "epoch": 11,
+          "loss": 0.5463,
+          "acc": 0.7857,
+          "val_loss": 0.473,
+          "val_acc": 0.8214
+        },
+        {
+          "epoch": 12,
+          "loss": 0.4949,
+          "acc": 0.8333,
+          "val_loss": 0.4081,
+          "val_acc": 0.9048
+        },
+        {
+          "epoch": 13,
+          "loss": 0.4481,
+          "acc": 0.8238,
+          "val_loss": 0.3709,
+          "val_acc": 0.881
+        },
+        {
+          "epoch": 14,
+          "loss": 0.4641,
+          "acc": 0.8048,
+          "val_loss": 0.327,
+          "val_acc": 0.9048
+        },
+        {
+          "epoch": 15,
+          "loss": 0.4146,
+          "acc": 0.8143,
+          "val_loss": 0.3312,
+          "val_acc": 0.8929
+        },
+        {
+          "epoch": 16,
+          "loss": 0.4173,
+          "acc": 0.8238,
+          "val_loss": 0.286,
+          "val_acc": 0.9405
+        },
+        {
+          "epoch": 17,
+          "loss": 0.3697,
+          "acc": 0.8381,
+          "val_loss": 0.2768,
+          "val_acc": 0.9167
+        },
+        {
+          "epoch": 18,
+          "loss": 0.346,
+          "acc": 0.8619,
+          "val_loss": 0.2456,
+          "val_acc": 0.9167
+        },
+        {
+          "epoch": 19,
+          "loss": 0.3087,
+          "acc": 0.8714,
+          "val_loss": 0.216,
+          "val_acc": 0.9405
+        },
+        {
+          "epoch": 20,
+          "loss": 0.2686,
+          "acc": 0.8952,
+          "val_loss": 0.2101,
+          "val_acc": 0.9524
+        },
+        {
+          "epoch": 21,
+          "loss": 0.2612,
+          "acc": 0.8857,
+          "val_loss": 0.205,
+          "val_acc": 0.9048
+        },
+        {
+          "epoch": 22,
+          "loss": 0.2534,
+          "acc": 0.8905,
+          "val_loss": 0.1829,
+          "val_acc": 0.9524
+        }
+      ]
+    },
+    {
+      "key": "densenet",
+      "version": "v2.0 DenseNet",
+      "name": "DermAI-DenseNet-Concat",
+      "architecture": "Dense Multi-Layer Feature Concatenation Net (TF.js)",
+      "dataset_version": "HAM10000-7Class-Augmented",
+      "status": "inactive",
+      "created_at": "2026-12-04T05:02:11.477Z",
+      "metrics": {
+        "accuracy": 0.7024,
+        "balanced_accuracy": 0.7024,
+        "macro_precision": 0.6955,
+        "macro_recall": 0.7024,
+        "macro_f1": 0.6519,
+        "sensitivity": 0.7024,
+        "specificity": 0.9504,
+        "auc_roc": 0.9725,
+        "mcc": 0.6797
+      },
+      "evaluation": {
+        "accuracy": 0.7024,
+        "balanced_accuracy": 0.7024,
+        "macro_precision": 0.6955,
+        "macro_recall": 0.7024,
+        "macro_f1": 0.6519,
+        "sensitivity": 0.7024,
+        "specificity": 0.9504,
+        "auc_roc": 0.9725,
+        "mcc": 0.6797,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            11,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            12,
+            0
+          ]
+        ],
+        "per_class_metrics": [
+          {
+            "code": "mel",
+            "name": "Melanoma",
+            "precision": 1,
+            "recall": 0.833,
+            "f1": 0.909,
+            "support": 12
+          },
+          {
+            "code": "nv",
+            "name": "Melanocytic Nevi",
+            "precision": 0.857,
+            "recall": 1,
+            "f1": 0.923,
+            "support": 12
+          },
+          {
+            "code": "bcc",
+            "name": "Basal Cell Carcinoma",
+            "precision": 0.571,
+            "recall": 1,
+            "f1": 0.727,
+            "support": 12
+          },
+          {
+            "code": "akiec",
+            "name": "Actinic Keratoses",
+            "precision": 1,
+            "recall": 0.333,
+            "f1": 0.5,
+            "support": 12
+          },
+          {
+            "code": "bkl",
+            "name": "Benign Keratosis",
+            "precision": 1,
+            "recall": 0.833,
+            "f1": 0.909,
+            "support": 12
+          },
+          {
+            "code": "df",
+            "name": "Dermatofibroma",
+            "precision": 0.44,
+            "recall": 0.917,
+            "f1": 0.595,
+            "support": 12
+          },
+          {
+            "code": "vasc",
+            "name": "Vascular Lesions",
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 12
+          }
+        ]
+      },
+      "training_history": [
+        {
+          "epoch": 1,
+          "loss": 1.9548,
+          "acc": 0.1476,
+          "val_loss": 1.8912,
+          "val_acc": 0.2143
+        },
+        {
+          "epoch": 2,
+          "loss": 1.9009,
+          "acc": 0.181,
+          "val_loss": 1.8275,
+          "val_acc": 0.369
+        },
+        {
+          "epoch": 3,
+          "loss": 1.8305,
+          "acc": 0.2905,
+          "val_loss": 1.769,
+          "val_acc": 0.369
+        },
+        {
+          "epoch": 4,
+          "loss": 1.7673,
+          "acc": 0.381,
+          "val_loss": 1.6942,
+          "val_acc": 0.5119
+        },
+        {
+          "epoch": 5,
+          "loss": 1.6947,
+          "acc": 0.3667,
+          "val_loss": 1.6146,
+          "val_acc": 0.4405
+        },
+        {
+          "epoch": 6,
+          "loss": 1.6036,
+          "acc": 0.4,
+          "val_loss": 1.5198,
+          "val_acc": 0.5357
+        },
+        {
+          "epoch": 7,
+          "loss": 1.525,
+          "acc": 0.4619,
+          "val_loss": 1.4314,
+          "val_acc": 0.5238
+        },
+        {
+          "epoch": 8,
+          "loss": 1.4445,
+          "acc": 0.4429,
+          "val_loss": 1.362,
+          "val_acc": 0.5357
+        },
+        {
+          "epoch": 9,
+          "loss": 1.4234,
+          "acc": 0.3952,
+          "val_loss": 1.3635,
+          "val_acc": 0.4048
+        },
+        {
+          "epoch": 10,
+          "loss": 1.3425,
+          "acc": 0.4762,
+          "val_loss": 1.2271,
+          "val_acc": 0.6667
+        },
+        {
+          "epoch": 11,
+          "loss": 1.285,
+          "acc": 0.5286,
+          "val_loss": 1.2073,
+          "val_acc": 0.5238
+        },
+        {
+          "epoch": 12,
+          "loss": 1.2315,
+          "acc": 0.5238,
+          "val_loss": 1.0959,
+          "val_acc": 0.5952
+        },
+        {
+          "epoch": 13,
+          "loss": 1.1866,
+          "acc": 0.4905,
+          "val_loss": 1.0402,
+          "val_acc": 0.6429
+        },
+        {
+          "epoch": 14,
+          "loss": 1.0722,
+          "acc": 0.6,
+          "val_loss": 0.9554,
+          "val_acc": 0.6429
+        },
+        {
+          "epoch": 15,
+          "loss": 1.036,
+          "acc": 0.581,
+          "val_loss": 0.8984,
+          "val_acc": 0.6905
+        },
+        {
+          "epoch": 16,
+          "loss": 0.988,
+          "acc": 0.6333,
+          "val_loss": 0.9066,
+          "val_acc": 0.5714
+        },
+        {
+          "epoch": 17,
+          "loss": 0.9491,
+          "acc": 0.5952,
+          "val_loss": 0.8197,
+          "val_acc": 0.7619
+        },
+        {
+          "epoch": 18,
+          "loss": 0.9548,
+          "acc": 0.6143,
+          "val_loss": 0.805,
+          "val_acc": 0.7024
+        },
+        {
+          "epoch": 19,
+          "loss": 0.9814,
+          "acc": 0.5714,
+          "val_loss": 0.8536,
+          "val_acc": 0.631
+        },
+        {
+          "epoch": 20,
+          "loss": 0.9239,
+          "acc": 0.5714,
+          "val_loss": 0.7262,
+          "val_acc": 0.7024
+        }
+      ]
+    },
+    {
+      "key": "efficientnet",
+      "version": "v1.1 EfficientNet",
+      "name": "DermAI-EfficientNet-SE",
+      "architecture": "Inverted Bottleneck + Squeeze-Excitation Net (TF.js)",
+      "dataset_version": "HAM10000-7Class-Augmented",
+      "status": "inactive",
+      "created_at": "2026-12-04T05:01:35.606Z",
+      "metrics": {
+        "accuracy": 0.7024,
+        "balanced_accuracy": 0.7024,
+        "macro_precision": 0.7347,
+        "macro_recall": 0.7024,
+        "macro_f1": 0.6706,
+        "sensitivity": 0.7024,
+        "specificity": 0.9504,
+        "auc_roc": 0.9559,
+        "mcc": 0.6601
+      },
+      "evaluation": {
+        "accuracy": 0.7024,
+        "balanced_accuracy": 0.7024,
+        "macro_precision": 0.7347,
+        "macro_recall": 0.7024,
+        "macro_f1": 0.6706,
+        "sensitivity": 0.7024,
+        "specificity": 0.9504,
+        "auc_roc": 0.9559,
+        "mcc": 0.6601,
+        "confusion_matrix": [
+          [
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            0,
+            0,
+            6,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            10,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            2,
+            0,
+            0,
+            6
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            12,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            9
+          ]
+        ],
+        "per_class_metrics": [
+          {
+            "code": "mel",
+            "name": "Melanoma",
+            "precision": 0.857,
+            "recall": 1,
+            "f1": 0.923,
+            "support": 12
+          },
+          {
+            "code": "nv",
+            "name": "Melanocytic Nevi",
+            "precision": 0.6,
+            "recall": 0.5,
+            "f1": 0.545,
+            "support": 12
+          },
+          {
+            "code": "bcc",
+            "name": "Basal Cell Carcinoma",
+            "precision": 0.714,
+            "recall": 0.833,
+            "f1": 0.769,
+            "support": 12
+          },
+          {
+            "code": "akiec",
+            "name": "Actinic Keratoses",
+            "precision": 1,
+            "recall": 0.167,
+            "f1": 0.286,
+            "support": 12
+          },
+          {
+            "code": "bkl",
+            "name": "Benign Keratosis",
+            "precision": 0.571,
+            "recall": 0.667,
+            "f1": 0.615,
+            "support": 12
+          },
+          {
+            "code": "df",
+            "name": "Dermatofibroma",
+            "precision": 0.8,
+            "recall": 1,
+            "f1": 0.889,
+            "support": 12
+          },
+          {
+            "code": "vasc",
+            "name": "Vascular Lesions",
+            "precision": 0.6,
+            "recall": 0.75,
+            "f1": 0.667,
+            "support": 12
+          }
+        ]
+      },
+      "training_history": [
+        {
+          "epoch": 1,
+          "loss": 1.9559,
+          "acc": 0.1381,
+          "val_loss": 1.9404,
+          "val_acc": 0.1429
+        },
+        {
+          "epoch": 2,
+          "loss": 1.9417,
+          "acc": 0.181,
+          "val_loss": 1.9323,
+          "val_acc": 0.2857
+        },
+        {
+          "epoch": 3,
+          "loss": 1.93,
+          "acc": 0.2333,
+          "val_loss": 1.904,
+          "val_acc": 0.2738
+        },
+        {
+          "epoch": 4,
+          "loss": 1.9002,
+          "acc": 0.2286,
+          "val_loss": 1.832,
+          "val_acc": 0.2857
+        },
+        {
+          "epoch": 5,
+          "loss": 1.8265,
+          "acc": 0.2524,
+          "val_loss": 1.7171,
+          "val_acc": 0.2857
+        },
+        {
+          "epoch": 6,
+          "loss": 1.788,
+          "acc": 0.2429,
+          "val_loss": 1.6597,
+          "val_acc": 0.3452
+        },
+        {
+          "epoch": 7,
+          "loss": 1.663,
+          "acc": 0.3,
+          "val_loss": 1.5934,
+          "val_acc": 0.2976
+        },
+        {
+          "epoch": 8,
+          "loss": 1.5712,
+          "acc": 0.319,
+          "val_loss": 1.4879,
+          "val_acc": 0.2857
+        },
+        {
+          "epoch": 9,
+          "loss": 1.4968,
+          "acc": 0.3571,
+          "val_loss": 1.4696,
+          "val_acc": 0.3929
+        },
+        {
+          "epoch": 10,
+          "loss": 1.4826,
+          "acc": 0.3667,
+          "val_loss": 1.3305,
+          "val_acc": 0.5476
+        },
+        {
+          "epoch": 11,
+          "loss": 1.3647,
+          "acc": 0.4429,
+          "val_loss": 1.2123,
+          "val_acc": 0.5714
+        },
+        {
+          "epoch": 12,
+          "loss": 1.277,
+          "acc": 0.5,
+          "val_loss": 1.2066,
+          "val_acc": 0.4643
+        },
+        {
+          "epoch": 13,
+          "loss": 1.2297,
+          "acc": 0.5238,
+          "val_loss": 1.0727,
+          "val_acc": 0.5476
+        },
+        {
+          "epoch": 14,
+          "loss": 1.1301,
+          "acc": 0.5333,
+          "val_loss": 0.9858,
+          "val_acc": 0.6548
+        },
+        {
+          "epoch": 15,
+          "loss": 1.0663,
+          "acc": 0.5952,
+          "val_loss": 0.9083,
+          "val_acc": 0.631
+        },
+        {
+          "epoch": 16,
+          "loss": 0.9733,
+          "acc": 0.5905,
+          "val_loss": 0.8535,
+          "val_acc": 0.6071
+        },
+        {
+          "epoch": 17,
+          "loss": 0.9121,
+          "acc": 0.5857,
+          "val_loss": 0.7709,
+          "val_acc": 0.6667
+        },
+        {
+          "epoch": 18,
+          "loss": 0.8054,
+          "acc": 0.6143,
+          "val_loss": 0.7482,
+          "val_acc": 0.7024
+        }
+      ]
+    },
+    {
+      "key": "resnet",
+      "version": "v1.0 ResNet50",
+      "name": "DermAI-ResNet-ResidualNet",
+      "architecture": "Residual Skip-Connection Patch Network (TF.js)",
+      "dataset_version": "HAM10000-7Class-Augmented",
+      "status": "inactive",
+      "created_at": "2026-12-04T05:01:07.231Z",
+      "metrics": {
+        "accuracy": 0.7976,
+        "balanced_accuracy": 0.7976,
+        "macro_precision": 0.7974,
+        "macro_recall": 0.7976,
+        "macro_f1": 0.782,
+        "sensitivity": 0.7976,
+        "specificity": 0.9663,
+        "auc_roc": 0.9817,
+        "mcc": 0.7694
+      },
+      "evaluation": {
+        "accuracy": 0.7976,
+        "balanced_accuracy": 0.7976,
+        "macro_precision": 0.7974,
+        "macro_recall": 0.7976,
+        "macro_f1": 0.782,
+        "sensitivity": 0.7976,
+        "specificity": 0.9663,
+        "auc_roc": 0.9817,
+        "mcc": 0.7694,
+        "confusion_matrix": [
+          [
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            7,
+            4,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            4,
+            6,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            12,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            12
+          ]
+        ],
+        "per_class_metrics": [
+          {
+            "code": "mel",
+            "name": "Melanoma",
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 12
+          },
+          {
+            "code": "nv",
+            "name": "Melanocytic Nevi",
+            "precision": 0.833,
+            "recall": 0.833,
+            "f1": 0.833,
+            "support": 12
+          },
+          {
+            "code": "bcc",
+            "name": "Basal Cell Carcinoma",
+            "precision": 0.778,
+            "recall": 0.583,
+            "f1": 0.667,
+            "support": 12
+          },
+          {
+            "code": "akiec",
+            "name": "Actinic Keratoses",
+            "precision": 0.714,
+            "recall": 0.833,
+            "f1": 0.769,
+            "support": 12
+          },
+          {
+            "code": "bkl",
+            "name": "Benign Keratosis",
+            "precision": 0.667,
+            "recall": 0.333,
+            "f1": 0.444,
+            "support": 12
+          },
+          {
+            "code": "df",
+            "name": "Dermatofibroma",
+            "precision": 0.667,
+            "recall": 1,
+            "f1": 0.8,
+            "support": 12
+          },
+          {
+            "code": "vasc",
+            "name": "Vascular Lesions",
+            "precision": 0.923,
+            "recall": 1,
+            "f1": 0.96,
+            "support": 12
+          }
+        ]
+      },
+      "training_history": [
+        {
+          "epoch": 1,
+          "loss": 1.9524,
+          "acc": 0.1524,
+          "val_loss": 1.9037,
+          "val_acc": 0.1905
+        },
+        {
+          "epoch": 2,
+          "loss": 1.8979,
+          "acc": 0.2,
+          "val_loss": 1.8508,
+          "val_acc": 0.2976
+        },
+        {
+          "epoch": 3,
+          "loss": 1.8398,
+          "acc": 0.2714,
+          "val_loss": 1.7553,
+          "val_acc": 0.2381
+        },
+        {
+          "epoch": 4,
+          "loss": 1.752,
+          "acc": 0.219,
+          "val_loss": 1.6634,
+          "val_acc": 0.2381
+        },
+        {
+          "epoch": 5,
+          "loss": 1.6504,
+          "acc": 0.3095,
+          "val_loss": 1.5357,
+          "val_acc": 0.3929
+        },
+        {
+          "epoch": 6,
+          "loss": 1.556,
+          "acc": 0.3429,
+          "val_loss": 1.4928,
+          "val_acc": 0.3095
+        },
+        {
+          "epoch": 7,
+          "loss": 1.4692,
+          "acc": 0.4095,
+          "val_loss": 1.2909,
+          "val_acc": 0.5714
+        },
+        {
+          "epoch": 8,
+          "loss": 1.3464,
+          "acc": 0.5048,
+          "val_loss": 1.2496,
+          "val_acc": 0.5595
+        },
+        {
+          "epoch": 9,
+          "loss": 1.2639,
+          "acc": 0.5095,
+          "val_loss": 1.2792,
+          "val_acc": 0.369
+        },
+        {
+          "epoch": 10,
+          "loss": 1.279,
+          "acc": 0.4952,
+          "val_loss": 0.9462,
+          "val_acc": 0.8333
+        },
+        {
+          "epoch": 11,
+          "loss": 1.0361,
+          "acc": 0.6524,
+          "val_loss": 0.8312,
+          "val_acc": 0.7857
+        },
+        {
+          "epoch": 12,
+          "loss": 0.9347,
+          "acc": 0.6333,
+          "val_loss": 0.6749,
+          "val_acc": 0.8333
+        },
+        {
+          "epoch": 13,
+          "loss": 0.7793,
+          "acc": 0.7619,
+          "val_loss": 0.5583,
+          "val_acc": 0.881
+        },
+        {
+          "epoch": 14,
+          "loss": 0.6732,
+          "acc": 0.7429,
+          "val_loss": 0.4389,
+          "val_acc": 0.9167
+        },
+        {
+          "epoch": 15,
+          "loss": 0.5799,
+          "acc": 0.8429,
+          "val_loss": 0.3893,
+          "val_acc": 0.8095
+        },
+        {
+          "epoch": 16,
+          "loss": 0.5291,
+          "acc": 0.8,
+          "val_loss": 0.4605,
+          "val_acc": 0.7976
+        }
+      ]
+    }
+  ],
+  "primary_evaluation": {
+    "model_name": "DermAI-Ensemble-v3",
+    "architecture": "Weighted Multi-Model Fusion (ResNet + EfficientNet + DenseNet + ViT)",
+    "dataset_version": "HAM10000-7Class-Augmented",
+    "accuracy": 0.9524,
+    "balanced_accuracy": 0.9524,
+    "macro_precision": 0.9551,
+    "macro_recall": 0.9524,
+    "macro_f1": 0.952,
+    "sensitivity": 0.9524,
+    "specificity": 0.9921,
+    "auc_roc": 0.9947,
+    "mcc": 0.9451,
+    "confusion_matrix": [
+      [
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        12,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        11,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12
+      ]
+    ],
+    "per_class_metrics": [
+      {
+        "code": "mel",
+        "name": "Melanoma",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 12
+      },
+      {
+        "code": "nv",
+        "name": "Melanocytic Nevi",
+        "precision": 0.9,
+        "recall": 0.75,
+        "f1": 0.818,
+        "support": 12
+      },
+      {
+        "code": "bcc",
+        "name": "Basal Cell Carcinoma",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 12
+      },
+      {
+        "code": "akiec",
+        "name": "Actinic Keratoses",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 12
+      },
+      {
+        "code": "bkl",
+        "name": "Benign Keratosis",
+        "precision": 0.786,
+        "recall": 0.917,
+        "f1": 0.846,
+        "support": 12
+      },
+      {
+        "code": "df",
+        "name": "Dermatofibroma",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 12
+      },
+      {
+        "code": "vasc",
+        "name": "Vascular Lesions",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "support": 12
+      }
+    ],
+    "quality_gate_stats": {
+      "total_screened": 294,
+      "passed_good": 235,
+      "passed_acceptable": 44,
+      "rejected_poor": 15,
+      "rejection_rate": 5
+    }
+  }
+}
